@@ -1,1 +1,4 @@
 pytest
+requests
+Appium-Python-Client
+pytest-html
